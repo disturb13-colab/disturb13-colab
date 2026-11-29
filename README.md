@@ -1,5 +1,3 @@
-# LSJ.github.io
-My GitHub Profile
 # My Profile
 
 안녕하세요.
